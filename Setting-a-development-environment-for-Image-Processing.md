@@ -48,7 +48,7 @@ Run the open datacube container, **Note:** if you are asked for a password don't
 docker run -it --name datacube -v ${PWD}:/home/datacube/shared donaurelio/open-datacube:1.6.1-stand-alone bash
 ```
 
-You will get something like, you don't need to provide a password, this is just information that is providing the container during the initialization.
+You will get something like, you don't need to provide a password, this is just information that is provided by the container during the initialization process.
 
 ```sh 
 [sudo] password for datacube: 
@@ -62,7 +62,7 @@ GRANT
 datacube@f66280b3439c:~$
 ```
 
-Create the database that will be used for the OpenDatacube to Index/Ingest scenes
+Create the database that will be used for the open datacube to Index/Ingest scenes
 
 ```sh
 datacube -v system init
@@ -80,7 +80,7 @@ Checking indexes/views.
 Done.
 ```
 
-Check that everything is working well, that is the cube is able to connect to the database
+Check that everything is working well, that is the open datacube cube is able to connect to the database
 
 ```sh 
 datacube system check
