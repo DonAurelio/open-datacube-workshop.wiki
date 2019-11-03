@@ -1,0 +1,85 @@
+### Introduction
+
+We will use a Docker Container as a development environment. You will be able to setting up docker using the commands described below. Then, we will setup the Open Datacube.
+
+### Install Docker
+
+Update the source list
+
+```sh 
+sudo apt-get update
+```
+
+Install the ubuntu distribution of docker
+
+```sh 
+sudo apt-get install docker.io
+```
+
+Create the **docker** group
+
+```sh 
+sudo groupadd docker
+```
+
+Add the current user to the docker group
+
+```sh 
+sudo usermod -aG docker $USER
+```
+
+Reboot your system 
+
+```sh 
+sudo reboot now
+```
+
+### Setting up Open Datacube
+
+Create a directory to work with OpenDatacube related projects
+
+```sh 
+mkdir datacube && cd  datacube
+```
+
+Run the open datacube container
+
+```sh 
+docker run -it --name datacube -v ${PWD}:/home/datacube/shared donaurelio/open-datacube:1.6.1-stand-alone bash
+```
+
+You will get something like, you don't need to provide a password, this is just information that is providing the container during the initialization.
+
+```sh 
+[sudo] password for datacube: 
+*** Create datacube Database ***
+CREATE ROLE
+ALTER ROLE
+ALTER ROLE
+ALTER ROLE
+CREATE DATABASE
+GRANT
+datacube@f66280b3439c:~$
+```
+
+Create the database that will be used for the OpenDatacube to Index/Ingest scenes (images)
+
+```sh
+datacube -v system init
+```
+
+Check that everything is working well, that is the cube is able to conenct to the database
+
+```sh 
+datacube system check
+
+Version:       1.6.1+0.gee3c3d81.dirty
+Config files:  /opt/custom-config.conf
+Host:          localhost:5432
+Database:      datacube
+User:          cube
+Environment:   None
+Index Driver:  default
+
+Valid connection:	YES
+```
