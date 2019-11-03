@@ -62,7 +62,7 @@ GRANT
 datacube@f66280b3439c:~$
 ```
 
-Create the database that will be used for the open datacube to Index/Ingest scenes
+Create the open datacube database tables 
 
 ```sh
 datacube -v system init
