@@ -100,7 +100,7 @@ Check all tasks run successfully
 8 successful, 0 failed
 ```
 
-# Inspect Datacube Data
+### Inspect Datacube Data
 
 Sometimes you need to know about the data you have available throught the datacube. So you can perform the following command an get some information about it.
 
