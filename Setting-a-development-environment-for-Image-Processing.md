@@ -1,6 +1,6 @@
 ### Introduction
 
-We will use a Docker Container as a development environment. You will be able to setting up docker using the commands described below. Then, we will setup the Open Datacube.
+We will use a Docker container as a development environment. You will be able to setting up docker using the commands described below. At the end of this section you will have a container ready for the analysis of satellite images.
 
 ### Install Docker
 
