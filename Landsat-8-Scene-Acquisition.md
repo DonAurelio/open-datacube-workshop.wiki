@@ -1,6 +1,6 @@
 ### Introduction
 
-In this section we will download Landsat 8 Scenes from the **USGS Earth Explorer Image Catalog**. Then, we will identify the components of a multi-spectral image provided by the catalog. In the next section, we will index the image into the datacube. 
+In this section we will download Landsat 8 Scenes from the **USGS Earth Explorer Scenes Catalog**. Then, we will identify the components of a multi-spectral image provided by the catalog. In the next section, we will index the image into the datacube. 
 
 ### Download Landsat 8 Scenes
 
