@@ -1,8 +1,16 @@
 # Welcome to the Open Datacube Workshop  wiki!
 
+### Content
+
+1. Gentle introduction to remote sensing and satellite image processing
+2. Setting a development environment for Image Processing
+3. Landsat 8 Scene Acquisition
+4. Landsat 8 scene Indexation/Ingestion
+5. First Application
+
 ### Abstract
 
-About 710 Earth Observation satellites are orbiting the Earth. "The satellites collect about 1,200 scenes (images) that take up about 1 terabyte of data every day". The Open Datacube initiative tackles the problem of organize, query and retrieve massive spatio-temporal data using a simple Python application as depicted bellow.
+About 710 Earth Observation satellites are orbiting the Earth. "The satellites collect about 1,200 scenes (images) that take up about 1 terabyte of data every day". The Open Datacube (ODC) initiative tackles the problem of organize, query and retrieve massive spatio-temporal data in a homogeneous way. We can then, query a satellite image like in the example depicted bellow:
 
 ```python
 import datacube
@@ -24,6 +32,4 @@ xarr = dc.load(
 )
 ```
 
-### Content
 
-1. Gentle introduction to remote sensing and satellite image processing
