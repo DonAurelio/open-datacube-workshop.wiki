@@ -14,15 +14,15 @@ The datacube needs to know about the properties of the scenes produced for every
 
 ### Product Creation
 
-The datacube require a folder on which it will place the scenes that it has indexed/ingested for each satellite (Product). For LS8_OLI_LASRC we will create that folder into the **/dc_storage** (datacube storage). In this directory we will also place the metadata generation script, description and ingestion files provided on this workshop.
+The datacube require a folder on which it will place the scenes that it has indexed/ingested for each satellite (Product). For LS8_OLI_LASRC we will create that folder into the **/dc_storage** (datacube storage). In this directory we will also place the metadata generation script, description and ingestion files.
 
 Create LS8_OLI_LASRC folder into **/dc_storage**
 
 ```sh 
-cp -r products/LS8_OLI_LASRC /dc_storage/
+cp -r open-datacube-workshop/products/LS8_OLI_LASRC/ /dc_storage/
 ```
 
-If you check the content of the **/dc_storage/LS8_OLI_LASRC** directory using the command below, you will get 3 files. But we only care about two of them, the **description_file.yml** will be used to tell the datacube which information a LS8_OLI_LASRC Scene contains. Then, the datacube will create a bunch of database tables to hold those data; The **ingest_file.yml** is the ingestion config file. 
+Check the content of the **/dc_storage/LS8_OLI_LASRC** directory. If you noted, we provided the metadata generation script, description and ingestion files on the LS8_OLI_LASRC folder.
 
 ```sh 
 ls /dc_storage/LS8_OLI_LASRC
@@ -64,9 +64,9 @@ product_type: LaSRC
 time: null
 ```
 
-## Data Indexing and Ingestion
+### Data Indexing and Ingestion
 
-Scenes are indexed on the datacube database for ease acces such data through the datacube Python API. An optional step performed by the datacube is the ingestion. This step divide the scene in pieces called tiles. This pieces are stored in dc_stoarge and improve the performance on queries made to the datacube, more details in [2]. 
+Scenes are indexed into the datacube database to be able to access such data through the datacube Python API. An optional step performed by the datacube is the ingestion. This step divide the scene in pieces. This pieces are stored in dc_stoarge and improve the performance on queries made to the datacube, more details in [2]. 
 
 Create a folder for the landsat 8 scenes we are intended to index (and ingest) in */source_storage*
 
@@ -74,16 +74,22 @@ Create a folder for the landsat 8 scenes we are intended to index (and ingest) i
 mkdir /source_storage/LS8_OLI_LASRC
 ```
 
-Copy the .tar.gz file you copied in /datacube_shared in /source_storage
+Copy the .tar.gz file you copied in **/datacube_shared** in **/source_storage**. Change LC080050572018122501T1-SC20190910190636 for the name of your .tar.gz file.
 
 ```sh 
-cp ~/data/LC080050572018122501T1-SC20190910190636.tar.gz /source_storage/LS8_OLI_LASRC
+cp ~/shared/LC080050572018122501T1-SC20190910190636.tar.gz /source_storage/LS8_OLI_LASRC
 ```
 
-Use the ingestion script to load the Landsat 8 Scene into the datacube. If the password of the **cube** user is requested use **cube**. 
+Install shapely, this Python module is needed by the ingestion script. 
+
+```sh
+pip3 install shapely
+```
+
+Use the ingestion script to load the Landsat 8 Scene into the datacube. If the password of the **datacube** user is requested use **datacube** as password. 
 
 ```sh 
-./scripts/IngestBatch.sh /source_storage/LS8_OLI_LASRC/ /dc_storage/LS8_OLI_LASRC/ingest_file.yml /dc_storage/LS8_OLI_LASRC/mgen_script.py
+./open-datacube-workshop/scripts/IngestBatch.sh /source_storage/LS8_OLI_LASRC/ /dc_storage/LS8_OLI_LASRC/ingest_file.yml /dc_storage/LS8_OLI_LASRC/mgen_script.py
 ```
 
 Check all tasks run successfully
@@ -92,14 +98,7 @@ Check all tasks run successfully
 8 successful, 0 failed
 ```
 
-# Todo 
-
-```sh 
-sudo apt install libgdal-dev
-```
-
-# References
+### References
 
 1. [Product](https://datacube-core.readthedocs.io/en/latest/architecture/data_model.html#product)
 2. [Indexing Data](https://datacube-core.readthedocs.io/en/latest/ops/indexing.html#indexing-data)
-
