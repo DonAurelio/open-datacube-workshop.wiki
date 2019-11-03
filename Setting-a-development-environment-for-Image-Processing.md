@@ -96,7 +96,7 @@ Index Driver:  default
 Valid connection:	YES
 ```
 
-Clone the following repository into, this repository contains files and scripts that will be used during the workshop
+Clone the following repository. This repository contains files and scripts that will be used during the workshop
 
 ```sh
 git clone https://github.com/DonAurelio/open-datacube-workshop.git
