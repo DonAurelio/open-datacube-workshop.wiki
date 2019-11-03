@@ -42,7 +42,7 @@ Create a directory to work with OpenDatacube related projects
 mkdir datacube && cd  datacube
 ```
 
-Run the open datacube container
+Run the open datacube container, **Note:** if you are asked for a password don't worry this is provided automatically, you only have to wait a few seconds.
 
 ```sh 
 docker run -it --name datacube -v ${PWD}:/home/datacube/shared donaurelio/open-datacube:1.6.1-stand-alone bash
