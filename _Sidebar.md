@@ -3,3 +3,4 @@
 * [Setting a development environment for Image Processing](https://github.com/DonAurelio/open-datacube-workshop/wiki/Setting-a-development-environment-for-Image-Processing)
 * [Landsat 8 Scene Acquisition](https://github.com/DonAurelio/open-datacube-workshop/wiki/Landsat-8-Scene-Acquisition)
 * [Landsat 8 scene Indexation and Ingestion](https://github.com/DonAurelio/open-datacube-workshop/wiki/Landsat-8-scene-Indexation-and-Ingestion)
+* [Fist Application](https://github.com/DonAurelio/open-datacube-workshop/wiki/First-Application)
