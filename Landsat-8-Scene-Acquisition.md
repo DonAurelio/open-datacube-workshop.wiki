@@ -110,9 +110,9 @@ Probably this part is related with the day the scene was processed for atmospher
 * SC = Unknown (information about this have to be verified on internet)
 * 20190909195339 = Processing year, month, day, hour, min, sec (2019/09/09 - 19:53:39)
 
-## Landsat Image Identifier
+### Landsat Image Identifier
 
-Scenes or images have unique identifiers that provide relevant information about the satellite from which they were taken and other relevant data about the scene, for example: **LC08_L1TP_005057_20181225_20190129_01_T1**, further information about this naming convention in [9].
+Scenes or images have unique identifiers that provide relevant information about the satellite from which they were taken and other relevant data about the scene, for example: **LC08_L1TP_005057_20181225_20190129_01_T1** is the scene identifier of the image we have downloaded, this name is present in all .tif files. Further information about this naming convention in [9].
 
 ### Landsat 8 Surface Reflectance Scenes
 
