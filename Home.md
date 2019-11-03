@@ -1,4 +1,4 @@
-# Welcome to the Open Datacube Workshop  wiki!
+### Welcome to the Open Datacube Workshop  wiki!
 
 This introductory workshop you will learn how to use the datacube to perform analysis on Landsat 8 Scenes using Python. 
 
