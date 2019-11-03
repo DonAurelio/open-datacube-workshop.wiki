@@ -4,16 +4,16 @@ In this section we will download Landsat 8 Scenes from the **USGS Earth Explorer
 
 ### Download Landsat 8 Scenes
 
-Landsat satellites collect pictures of earth called scenes. Colombia is covered by aproximately 86 scenes of Landsat as depicted bellow. The yellow squares represent the scenes and red squares are called tiles.
+Landsat satellites collect pictures of earth called scenes. Colombia is covered by approximately 86 scenes of Landsat as depicted bellow. The yellow squares represent the scenes and red squares are called tiles.
 
 ![alt text](https://raw.githubusercontent.com/DonAurelio/open-datacube-workshop/master/img/colombia_scenes.png)
 
-Each yellow square is labeled using the **path-row** notation. This notation allow user reference any landsat scene specifiying the PATH and ROW numbers. We can obtain scenes based on this notation using the [EarthExplorer](https://earthexplorer.usgs.gov/), this viewer require you to be registered. We will request scenes from 01/01/2016 to 12/31/2018 for the PATH=5 and ROW=57. This scene cover part of Vichada Deparment in Colombia. 
+Each yellow square is labeled using the **path-row** notation. This notation allow user reference any Landsat scene specifying the PATH and ROW numbers. We can obtain scenes based on this notation using the [EarthExplorer](https://earthexplorer.usgs.gov/), this viewer require you to be registered. We will request scenes from 01/01/2016 to 12/31/2018 for the PATH=5 and ROW=57. This scene cover part of Vichada Department in Colombia. 
 
 ![alt text](https://raw.githubusercontent.com/DonAurelio/open-datacube-workshop/master/img/ee_1.png)
 
 
-The next step is the selection of the Scene Collection (Dataset). We will use the Landsat Collection 1 - Level-1. Each level of the landsat collection perform some image correction inteded for different analysis. In particular, Level-2 performs Surface Reflectance Correction to mitigate atmospheric effects over images (scenes). Further information about Landsat Collection Levels can be found in [3].
+The next step is the selection of the Scene Collection (Dataset). We will use the Landsat Collection 1 - Level-2 (On-Demand). Each level of the Landsat collection perform some image correction intended for different analysis. In particular, Level-2 performs Surface Reflectance Correction to mitigate atmospheric effects over images (scenes). Further information about Landsat Collection Levels can be found in [3].
 
 ![alt text](https://raw.githubusercontent.com/DonAurelio/open-datacube-workshop/master/img/ee_2.png)
 
@@ -21,7 +21,7 @@ After the Landsat Collection seleciton, we will get the scenes that match the cr
 
 ![alt text](https://raw.githubusercontent.com/DonAurelio/open-datacube-workshop/master/img/ee_3.png)
 
-You will receive and email on which the EarthExplorer platform will confirm the reception of your order, i.e., your request is in a queue waiting for being processed. A link may be available to track the status of your order.
+You will receive and email on which the Earth Explorer platform will confirm the reception of your order, i.e., your request is in a queue waiting for being processed. A link may be available to track the status of your order.
 
 ![alt text](https://raw.githubusercontent.com/DonAurelio/open-datacube-workshop/master/img/ee_4.png)
 
@@ -69,7 +69,7 @@ For Example: LC080030572019050401T1-SC20190909195339
 * 01 = Collection number (01, 02, …)
 * T1 = Collection category (“RT”=Real-Time, “T1”=Tier 1, “T2”=Tier 2)
 
-Probably this part is related with the day the scene was processed for atmosphericall correction.
+Probably this part is related with the day the scene was processed for atmospheric correction.
 
 * SC = Unknown (information about this have to be verified on internet)
 * 20190909195339 = Processing year, month, day, hour, min, sec (2019/09/09 - 19:53:39)
