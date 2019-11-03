@@ -1,6 +1,6 @@
 ### Welcome to the Open Datacube Workshop  wiki!
 
-This introductory workshop you will learn how to use the datacube to perform analysis on Landsat 8 Scenes using Python. 
+This introductory workshop you will learn how to use the open datacube to perform analysis on Landsat 8 Satellite Images using Python. 
 
 ### Content
 
@@ -10,9 +10,9 @@ This introductory workshop you will learn how to use the datacube to perform ana
 4. Landsat 8 scene Indexation/Ingestion
 5. First Application
 
-### Abstract
+### Motivation
 
-About 710 Earth Observation satellites are orbiting the Earth. "The satellites collect about 1,200 scenes (images) that take up about 1 terabyte of data every day". The Open Datacube (ODC) initiative tackles the problem of organize, query and retrieve massive spatio-temporal data in a homogeneous way. We can then, query a satellite image like in the example depicted bellow:
+About 710 Earth Observation satellites are orbiting the Earth. "The satellites collect about 1,200 scenes (images) that take up about 1 terabyte of data every day". The **Open Datacube (ODC)** initiative tackles the problem of organize, query and retrieve massive spatio-temporal data in a homogeneous way. We can then, query a satellite image like in the example depicted bellow:
 
 ```python
 import datacube
