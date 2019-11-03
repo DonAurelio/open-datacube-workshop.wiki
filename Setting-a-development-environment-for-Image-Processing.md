@@ -62,13 +62,25 @@ GRANT
 datacube@f66280b3439c:~$
 ```
 
-Create the database that will be used for the OpenDatacube to Index/Ingest scenes (images)
+Create the database that will be used for the OpenDatacube to Index/Ingest scenes
 
 ```sh
 datacube -v system init
+
+2019-11-03 02:56:41,462 144 datacube INFO Running datacube command: /usr/local/bin/datacube -v system init
+Initialising database...
+2019-11-03 02:56:41,567 144 datacube.drivers.postgres._core INFO Ensuring user roles.
+2019-11-03 02:56:42,017 144 datacube.drivers.postgres._core INFO Creating schema.
+2019-11-03 02:56:42,019 144 datacube.drivers.postgres._core INFO Creating tables.
+2019-11-03 02:56:43,188 144 datacube.drivers.postgres._core INFO Adding role grants.
+2019-11-03 02:56:43,198 144 datacube.index.index INFO Adding default metadata types.
+Created.
+Checking indexes/views.
+2019-11-03 02:56:43,381 144 datacube.drivers.postgres._api INFO Checking dynamic views/indexes. (rebuild views=True, indexes=False)
+Done.
 ```
 
-Check that everything is working well, that is the cube is able to conenct to the database
+Check that everything is working well, that is the cube is able to connect to the database
 
 ```sh 
 datacube system check
