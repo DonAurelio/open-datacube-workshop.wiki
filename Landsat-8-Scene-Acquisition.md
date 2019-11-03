@@ -118,7 +118,7 @@ Scenes or images have unique identifiers that provide relevant information about
 
 The **Landsat 8 OLI LASRC** scenes the we will use on this workshop are images belonging to the Collection 1 - Level 2 (On demand) of the USGS Earth Explorer Image Catalog. Level 2 images have atmospheric Surface Reflectance corrections (SR). These corrections mitigate the effect of gases and aerosols that are in the atmosphere and can affect the reflectance of the earth felt by the satellite (sensor). Atmospheric corrections are carried out by the LASRC algorithm (Landsat Surface Reflectance Code)
 
-During the generation of the corrected reflectance surface scenes, the LASRC algorithm evaluates the quality of each pixel and this information is recorded in 3 additional bands (**aerosol**, **pixel_qa**, ** radsat_qa**) that are generated at the end of the reflectance correction.
+During the generation of the corrected reflectance surface scenes, the LASRC algorithm evaluates the quality of each pixel and this information is recorded in 3 additional bands (**aerosol**, **pixel_qa**, **radsat_qa**) that are generated at the end of the reflectance correction.
 
 ### References
 
