@@ -45,7 +45,7 @@ mkdir datacube && cd  datacube
 Run the open datacube container, **Note:** if you are asked for a password don't worry this is provided automatically, you only have to wait a few seconds.
 
 ```sh 
-docker run -it --name datacube -v ${PWD}:/home/datacube/shared donaurelio/open-datacube:1.6.1-stand-alone bash
+docker run -it --name datacube -p 8888:8888 -v ${PWD}:/home/datacube/shared donaurelio/open-datacube:1.6.1-stand-alone bash
 ```
 
 You will get something like, you don't need to provide a password, this is just information that is provided by the container during the initialization process.
