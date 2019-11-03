@@ -2,12 +2,6 @@
 
 In this section we will download Landsat 8 Scenes from the **USGS Earth Explorer Image Catalog**. Then, we will identify the components of a multi-spectral image provided by the catalog. In the next section, we will index the image into the datacube. 
 
-### Landsat 8 Surface Reflectance Scenes
-
-The **Landsat 8 OLI LASRC** scenes the we will use on this workshop are images belonging to the Collection 1 - Level 2 (On demand) of the USGS Earth Explorer Image Catalog. Level 2 images have atmospheric Surface Reflectance corrections (SR). These corrections mitigate the effect of gases and aerosols that are in the atmosphere and can affect the reflectance of the earth felt by the satellite (sensor). Atmospheric corrections are carried out by the LASRC algorithm (Landsat Surface Reflectance Code)
-
-During the generation of the corrected reflectance surface scenes, the LASRC algorithm evaluates the quality of each pixel and this information is recorded in 3 bands additional bands (**sr_aerosol**, **pixel_qa**, ** radsat_qa**) that are generated at the end of the reflectance corection.
-
 ### Download Landsat 8 Scenes
 
 Landsat satellites collect pictures of earth called scenes. Colombia is covered by aproximately 86 scenes of Landsat as depicted bellow. The yellow squares represent the scenes and red squares are called tiles.
@@ -51,6 +45,13 @@ Download the scene
 
 ![alt text](https://raw.githubusercontent.com/DonAurelio/open-datacube-workshop/master/img/ee_9.png)
 
+### Place the .tar.gz file into **shared** directory.
+
+### Landsat 8 Surface Reflectance Scenes
+
+The **Landsat 8 OLI LASRC** scenes the we will use on this workshop are images belonging to the Collection 1 - Level 2 (On demand) of the USGS Earth Explorer Image Catalog. Level 2 images have atmospheric Surface Reflectance corrections (SR). These corrections mitigate the effect of gases and aerosols that are in the atmosphere and can affect the reflectance of the earth felt by the satellite (sensor). Atmospheric corrections are carried out by the LASRC algorithm (Landsat Surface Reflectance Code)
+
+During the generation of the corrected reflectance surface scenes, the LASRC algorithm evaluates the quality of each pixel and this information is recorded in 3 additional bands (**sr_aerosol**, **pixel_qa**, ** radsat_qa**) that are generated at the end of the reflectance corection.
 
 ## Scenes in General and Landsat Collection 1 Level-2 (On-Demand)
 
